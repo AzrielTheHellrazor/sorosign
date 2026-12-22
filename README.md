@@ -2,6 +2,8 @@
 
 Responsible vulnerability disclosure and trust-minimized bug bounty escrow for Stellar / Soroban protocols.
 
+> **Status: v0.1 Pre-Sprint Prototype.** This repository contains the working v0.1 `sorosign-escrow` contract deployed on Stellar Testnet and the initial `sorosign-cli` SHA-256 commitment tool (`hash`, `commit`, `verify`). Storage TTL management, arbiter timeout handling, structured events, encrypted PoC packaging, and deterministic `from_ledger_snapshot` local replay are scoped for the upcoming 30-day Stellar Instawards sprint (v1.0).
+
 ## Why Sorosign
 
 Stellar's official HackerOne bug bounty explicitly excludes third-party dApps, and Soroban Audit Bank only covers pre-launch audits. Live Soroban protocols lack a native on-chain layer for:
