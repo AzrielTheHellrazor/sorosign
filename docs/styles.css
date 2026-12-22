@@ -248,8 +248,7 @@ button:focus-visible {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-12);
-  padding-top: var(--space-10);
-  border-top: 1px solid var(--hairline);
+  padding-top: var(--space-4);
 }
 
 .pillar h3 {
@@ -293,6 +292,7 @@ button:focus-visible {
   font-weight: 500;
   line-height: 1.04;
   letter-spacing: -0.035em;
+  text-wrap: balance;
   overflow-wrap: break-word;
   min-width: 0;
 }
