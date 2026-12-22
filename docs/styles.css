@@ -175,7 +175,7 @@ button:focus-visible {
 .poster-hero__grid {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  gap: var(--space-8);
+  gap: var(--space-4);
   align-items: center;
 }
 
@@ -210,20 +210,14 @@ button:focus-visible {
 
 .globe-world {
   position: relative;
-  width: 100%;
+  width: 116%;
+  margin-left: -6%;
   aspect-ratio: 1 / 1;
-  max-height: 680px;
-  min-height: 360px;
-  background: radial-gradient(50% 50% at 50% 50%, var(--globe-glow), var(--globe-fade) 72%);
+  min-height: 480px;
+  background-color: transparent;
   overflow: hidden;
-}
-
-.globe-world::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: radial-gradient(62% 62% at 50% 50%, var(--globe-fade) 58%, var(--globe-edge) 100%);
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, var(--ink) 54%, transparent 74%);
+  mask-image: radial-gradient(circle at 50% 50%, var(--ink) 54%, transparent 74%);
 }
 
 /* Quiet Editorial Cadence (Home Section 2) */
@@ -234,11 +228,11 @@ button:focus-visible {
 
 .cadence__statement {
   margin: 0 0 var(--space-16);
-  max-width: 24ch;
+  max-width: none;
   font-family: var(--font-display);
-  font-size: clamp(30px, 3.8vw, 52px);
+  font-size: clamp(24px, 2.8vw, 40px);
   font-weight: 500;
-  line-height: 1.08;
+  line-height: 1.15;
   letter-spacing: -0.03em;
   overflow-wrap: break-word;
   min-width: 0;
@@ -444,8 +438,10 @@ button:focus-visible {
   }
 
   .globe-world {
+    width: 100%;
+    margin-left: 0;
     max-height: 440px;
-    min-height: 300px;
+    min-height: 320px;
   }
 }
 
