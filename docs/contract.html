@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contract and Testnet verification: Sorosign</title>
+<meta name="description" content="Deployed Stellar Testnet Soroban contract ID, WASM hash, nine exported functions, and sorosign-cli verification commands.">
+<meta name="theme-color" content="#090A0C">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="wrap site-nav__inner">
+    <a class="brand" href="index.html">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M6 23a11 11 0 0 1 18-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/>
+        <circle cx="24" cy="14" r="2.6" fill="#5AB9FC"/>
+      </svg>
+      <span>Sorosign</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Overview</a>
+      <a href="contract.html" aria-current="page">Contract</a>
+      <a href="https://github.com/AzrielTheHellrazor/sorosign" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="doc-hero" aria-labelledby="doc-title">
+    <div class="wrap">
+      <h1 class="doc-hero__title" id="doc-title">Testnet contract and CLI</h1>
+      <p class="doc-hero__lead">Every on-chain address, hash, and command for Sprint 1 verification.</p>
+    </div>
+  </section>
+
+  <section class="doc-band doc-band--surface" aria-labelledby="deploy-heading">
+    <div class="wrap doc-grid">
+      <div>
+        <h2 class="doc-heading" id="deploy-heading">Stellar Testnet deployment</h2>
+        <p class="doc-note">Compiled with rustc 1.100.1 and soroban-sdk 23.5.3. All nine contract entry points are live.</p>
+      </div>
+      <ul class="spec-list">
+        <li>
+          <div>
+            <span class="spec-list__label">Contract address</span>
+            <span class="spec-list__sub"><a class="code-link" href="https://lab.stellar.org/r/testnet/contract/CDDAITXLUUUK43YI5AZY2PFU3EQUWJRXROFFUE6VQNXMNL2QHUCFUFJX" target="_blank" rel="noopener"><code>CDDAITXLUUUK43YI5AZY2PFU3EQUWJRXROFFUE6VQNXMNL2QHUCFUFJX</code></a></span>
+          </div>
+          <span class="spec-list__val">Testnet</span>
+        </li>
+        <li>
+          <div>
+            <span class="spec-list__label">Deploy transaction</span>
+            <span class="spec-list__sub"><a class="code-link" href="https://stellar.expert/explorer/testnet/tx/dec97284757fb8509de797f0fa3f322d7c2225d74ffc42a626a30b738eefb10b" target="_blank" rel="noopener"><code>dec97284757fb8509de797f0fa3f322d7c2225d74ffc42a626a30b738eefb10b</code></a></span>
+          </div>
+          <span class="spec-list__val">Confirmed</span>
+        </li>
+        <li>
+          <div>
+            <span class="spec-list__label">Compiled bytecode hash</span>
+            <span class="spec-list__sub"><code class="code-link">84a74ed996c1ac689f929b85e8846a5bd75dd7d5936abc3dd8a082f9064cbba3</code></span>
+          </div>
+          <span class="spec-list__val">12,510 B</span>
+        </li>
+        <li>
+          <div>
+            <span class="spec-list__label">Unit tests</span>
+            <span class="spec-list__sub">Four Soroban escrow tests and one CLI commitment test.</span>
+          </div>
+          <span class="spec-list__val">5 / 5 pass</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="doc-band" aria-labelledby="cli-heading">
+    <div class="wrap doc-grid">
+      <div>
+        <h2 class="doc-heading" id="cli-heading">Local verification</h2>
+        <p class="doc-note">Clone the public repository to run the test suite or compute an on-chain SHA-256 commitment.</p>
+      </div>
+      <pre class="console">git clone https://github.com/AzrielTheHellrazor/sorosign.git
+cd sorosign
+cargo test
+cargo run -p sorosign-cli -- commit README.md 1111111111111111111111111111111111111111111111111111111111111111</pre>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer__row">
+    <span>Sorosign</span>
+    <div class="footer__links">
+      <a href="index.html">Overview</a>
+      <a href="https://github.com/AzrielTheHellrazor/sorosign" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://lab.stellar.org/r/testnet/contract/CDDAITXLUUUK43YI5AZY2PFU3EQUWJRXROFFUE6VQNXMNL2QHUCFUFJX" target="_blank" rel="noopener">Stellar Lab</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

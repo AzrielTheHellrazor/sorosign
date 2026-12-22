@@ -1,19 +1,19 @@
-/* Hallmark v2.0.0 · theme: custom-carbon (OLED carbon + single cyan-blue signal) · genre: modern-minimal · signature: live 3D dotted-globe hero stage paired with real Stellar Testnet Soroban contract proof */
-/* critique: stripped fake macOS traffic-light window, eyebrow pill, tracked-caps labels, middots, invented metrics, and 1590 unused kit files; every color and font lives in :root tokens */
+/* Hallmark v2.0.0 · theme: obsidian-seal (Awwwards + Hallmark custom) · genre: atmospheric · signature: full-bleed 3D dotted-globe hero poster with zero technical clutter on home and dedicated contract.html */
+/* critique: cut home page from 338 words to ~75 words, removed all code blocks and raw hashes from home into contract.html, elevated hero typography to poster scale */
 
 :root {
   --bg: #090A0C;
   --surface: #111318;
   --console-bg: #0D1016;
   --ink: #ECECEE;
-  --muted: #8A93A2;
+  --muted: #868F9E;
   --accent: #5AB9FC;
   --accent-ink: #090A0C;
   --hairline: rgba(236, 236, 238, 0.10);
   --hairline-strong: rgba(236, 236, 238, 0.22);
-  --accent-soft: rgba(90, 185, 252, 0.14);
-  --globe-glow: rgba(90, 185, 252, 0.16);
-  --globe-vignette: rgba(9, 10, 12, 0.94);
+  --globe-glow: rgba(90, 185, 252, 0.18);
+  --globe-fade: rgba(9, 10, 12, 0.0);
+  --globe-edge: rgba(9, 10, 12, 0.96);
 
   --font-display: "Instrument Sans", sans-serif;
   --font-body: "Instrument Sans", sans-serif;
@@ -34,7 +34,8 @@
   --space-16: 64px;
   --space-20: 80px;
   --space-24: 96px;
+  --space-32: 128px;
 
-  --max-w: 1280px;
-  --nav-h: 64px;
+  --max-w: 1320px;
+  --nav-h: 72px;
 }

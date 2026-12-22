@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sorosign: Bug bounty escrow for Soroban protocols</title>
-<meta name="description" content="On-chain commit-reveal vulnerability disclosure, offline PoC replay, and 2-of-3 timelocked bug bounty escrow live on Stellar Testnet.">
+<title>Sorosign: Bug bounty escrow for Soroban</title>
+<meta name="description" content="Commit vulnerability hashes on-chain, replay PoCs offline, and settle bounties through 2-of-3 timelocked escrow on Stellar.">
 <meta name="theme-color" content="#090A0C">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,7 +18,7 @@
 
 <header class="site-nav">
   <div class="wrap site-nav__inner">
-    <a class="brand" href="#main">
+    <a class="brand" href="index.html">
       <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
         <path d="M6 23a11 11 0 0 1 18-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/>
         <circle cx="24" cy="14" r="2.6" fill="#5AB9FC"/>
@@ -26,209 +26,78 @@
       <span>Sorosign</span>
     </a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="#protocol">Protocol</a>
-      <a href="#workflow">Workflow</a>
-      <a href="#testnet">Testnet</a>
+      <a href="contract.html">Contract</a>
+      <a href="https://github.com/AzrielTheHellrazor/sorosign" target="_blank" rel="noopener">GitHub</a>
     </nav>
-    <a class="btn btn--primary btn--compact" href="https://lab.stellar.org/r/testnet/contract/CDDAITXLUUUK43YI5AZY2PFU3EQUWJRXROFFUE6VQNXMNL2QHUCFUFJX" target="_blank" rel="noopener">Inspect contract</a>
   </div>
 </header>
 
 <main id="main">
-  <section class="hero" aria-labelledby="hero-heading">
-    <div class="wrap hero__grid">
-      <div class="hero__copy">
-        <h1 class="hero__title" id="hero-heading">Bug bounty escrow for Soroban</h1>
-        <p class="hero__lead">Commit vulnerability hashes on-chain, replay PoCs offline, and settle via 2-of-3 escrow.</p>
+  <section class="poster-hero" aria-labelledby="hero-heading">
+    <div class="wrap poster-hero__grid">
+      <div class="poster-hero__copy">
+        <h1 class="poster-hero__title" id="hero-heading">Seal the disclosure first.</h1>
+        <p class="poster-hero__lead">Timelocked bug bounty escrow and offline PoC verification for Soroban protocols.</p>
         <div class="btn-group">
-          <a class="btn btn--primary" href="https://lab.stellar.org/r/testnet/contract/CDDAITXLUUUK43YI5AZY2PFU3EQUWJRXROFFUE6VQNXMNL2QHUCFUFJX" target="_blank" rel="noopener">Inspect Testnet contract</a>
-          <a class="btn btn--ghost" href="https://github.com/AzrielTheHellrazor/sorosign" target="_blank" rel="noopener">Read source on GitHub</a>
+          <a class="btn btn--primary" href="contract.html">Inspect Testnet contract</a>
+          <a class="btn btn--ghost" href="https://github.com/AzrielTheHellrazor/sorosign" target="_blank" rel="noopener">GitHub</a>
         </div>
-        <dl class="hero__facts">
-          <div>
-            <dt>Soroban contract</dt>
-            <dd>9 functions</dd>
-          </div>
-          <div>
-            <dt>Optimized WASM</dt>
-            <dd>12,510 bytes</dd>
-          </div>
-          <div>
-            <dt>Rust unit tests</dt>
-            <dd>5 / 5 passing</dd>
-          </div>
-        </dl>
       </div>
-      <div class="globe-stage" data-fx="dotted-globe" data-fx-seed="17" role="img" aria-label="Interactive dotted globe showing global vulnerability disclosures across the Stellar network"></div>
+      <div class="globe-world" data-fx="dotted-globe" data-fx-seed="17" role="img" aria-label="Rotating dotted globe representing global security researchers submitting disclosures to Soroban protocols"></div>
     </div>
   </section>
 
-  <section class="band band--surface" id="protocol" aria-labelledby="protocol-heading">
-    <div class="wrap band__grid">
-      <div>
-        <h2 class="section-title" id="protocol-heading">Built for live Soroban protocols</h2>
-        <p class="section-body">Stellar’s HackerOne program excludes third-party dApps, and Soroban Audit Bank covers pre-launch audits only. Sorosign gives deployed protocols an isolated, verifiable disclosure and bounty settlement layer without autonomous exploit execution.</p>
-      </div>
-      <ul class="spec-list">
-        <li>
-          <div>
-            <span class="spec-list__title">Per-program capped escrow</span>
-            <span class="spec-list__desc">Every protocol holds its own isolated balance and maximum bounty cap.</span>
-          </div>
-          <span class="spec-list__val">No shared pool</span>
-        </li>
-        <li>
-          <div>
-            <span class="spec-list__title">Anti-ghosting withdrawal timelock</span>
-            <span class="spec-list__desc">Withdrawals stay blocked while any disclosure is active and require a timelock after closure.</span>
-          </div>
-          <span class="spec-list__val">On-chain lock</span>
-        </li>
-        <li>
-          <div>
-            <span class="spec-list__title">2-of-3 multisig settlement</span>
-            <span class="spec-list__desc">Any two distinct signers among protocol, researcher, and arbiter finalize the payout amount.</span>
-          </div>
-          <span class="spec-list__val">2-of-3 quorum</span>
-        </li>
-        <li>
-          <div>
-            <span class="spec-list__title">Zero autonomous auto-drain</span>
-            <span class="spec-list__desc">Exploits never execute on-chain; all PoC verification runs deterministically offline.</span>
-          </div>
-          <span class="spec-list__val">Offline replay</span>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="band" id="workflow" aria-labelledby="workflow-heading">
+  <section class="cadence" aria-labelledby="cadence-heading">
     <div class="wrap">
-      <h2 class="section-title" id="workflow-heading">Three steps from report to payout</h2>
-      <p class="section-body">Each step maps directly to the deployed Rust contract and CLI in this repository.</p>
-      <ol class="steps">
-        <li class="step">
-          <div>
-            <h3 class="step__title">Commit the hash on-chain</h3>
-            <p class="step__text">Compute SHA-256(poc_hash || salt) locally with sorosign-cli and record the commitment via commit_disclosure. This proves first-finder priority and locks protocol withdrawals.</p>
-          </div>
-          <pre class="console">$ cargo run -p sorosign-cli -- commit report.enc $SALT
-poc_hash=a94f1c...
-commitment=7c2b9e...
-
-$ stellar contract invoke \
-  --id CDDAITXLUUUK43YI5AZY2PFU3EQUWJRXROFFUE6VQNXMNL2QHUCFUFJX \
-  --network testnet -- commit_disclosure</pre>
-        </li>
-        <li class="step">
-          <div>
-            <h3 class="step__title">Verify and replay offline</h3>
-            <p class="step__text">After reveal_disclosure validates the on-chain SHA-256 preimage, the protocol and arbiter verify the file with sorosign-cli and replay the PoC locally against soroban-sdk ledger snapshots.</p>
-          </div>
-          <pre class="console">$ cargo run -p sorosign-cli -- verify report.enc $SALT $COMMITMENT
-OK: commitment matches
-
-$ cargo test
-running 4 tests (sorosign_escrow) ... ok
-running 1 test  (sorosign_cli)    ... ok</pre>
-        </li>
-        <li class="step">
-          <div>
-            <h3 class="step__title">Settle by 2-of-3 quorum</h3>
-            <p class="step__text">Protocol, researcher, or arbiter submit matching payout amounts through approve_payout. Once two distinct roles agree, the contract transfers funds directly to the researcher.</p>
-          </div>
-          <pre class="console">approve_payout(disclosure_id, researcher, amount) -&gt; Revealed
-approve_payout(disclosure_id, protocol,   amount) -&gt; Resolved
-token::Client::transfer(escrow -&gt; researcher, amount)</pre>
-        </li>
-      </ol>
+      <h2 class="cadence__statement" id="cadence-heading">Proof of priority on-chain. Zero exploit execution on mainnet.</h2>
+      <div class="pillars">
+        <article class="pillar">
+          <h3>Commit</h3>
+          <p>Lock a SHA-256 disclosure hash on Soroban and arm the withdrawal timelock.</p>
+        </article>
+        <article class="pillar">
+          <h3>Replay</h3>
+          <p>Verify the PoC deterministically offline with soroban-sdk ledger snapshots.</p>
+        </article>
+        <article class="pillar">
+          <h3>Settle</h3>
+          <p>Release capped per-program escrow by 2-of-3 quorum among protocol, researcher, and arbiter.</p>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section class="band band--surface" id="testnet" aria-labelledby="testnet-heading">
-    <div class="wrap band__grid">
-      <div>
-        <h2 class="section-title" id="testnet-heading">Live on Stellar Testnet</h2>
-        <p class="section-body">Sprint 1 ships the Soroban escrow contract and CLI verifier. Sprint 2 adds the Freighter web interface and event indexer; Sprint 3 covers pilot protocol onboarding and mainnet hardening.</p>
-        <div class="btn-group proof-actions">
-          <a class="btn btn--primary" href="https://lab.stellar.org/r/testnet/contract/CDDAITXLUUUK43YI5AZY2PFU3EQUWJRXROFFUE6VQNXMNL2QHUCFUFJX" target="_blank" rel="noopener">Open in Stellar Lab</a>
-          <a class="btn btn--ghost" href="https://stellar.expert/explorer/testnet/tx/dec97284757fb8509de797f0fa3f322d7c2225d74ffc42a626a30b738eefb10b" target="_blank" rel="noopener">View deploy transaction</a>
-        </div>
+  <section class="closing-band" aria-labelledby="closing-heading">
+    <div class="wrap closing-band__inner">
+      <h2 class="closing-band__title" id="closing-heading">Live on Stellar Testnet.</h2>
+      <div class="btn-group">
+        <a class="btn btn--primary" href="contract.html">Contract and CLI details</a>
+        <a class="btn btn--ghost" href="https://lab.stellar.org/r/testnet/contract/CDDAITXLUUUK43YI5AZY2PFU3EQUWJRXROFFUE6VQNXMNL2QHUCFUFJX" target="_blank" rel="noopener">Open in Stellar Lab</a>
       </div>
-      <ul class="spec-list">
-        <li>
-          <div>
-            <span class="spec-list__title">Contract address</span>
-            <span class="spec-list__desc"><a class="hash-link" href="https://lab.stellar.org/r/testnet/contract/CDDAITXLUUUK43YI5AZY2PFU3EQUWJRXROFFUE6VQNXMNL2QHUCFUFJX" target="_blank" rel="noopener"><code>CDDAITXLUUUK43YI5AZY2PFU3EQUWJRXROFFUE6VQNXMNL2QHUCFUFJX</code></a></span>
-          </div>
-          <span class="spec-list__val">Testnet</span>
-        </li>
-        <li>
-          <div>
-            <span class="spec-list__title">WASM SHA-256 hash</span>
-            <span class="spec-list__desc"><code class="hash-link">84a74ed996c1ac689f929b85e8846a5bd75dd7d5936abc3dd8a082f9064cbba3</code></span>
-          </div>
-          <span class="spec-list__val">12,510 B</span>
-        </li>
-        <li>
-          <div>
-            <span class="spec-list__title">Source repository</span>
-            <a class="hash-link" href="https://github.com/AzrielTheHellrazor/sorosign" target="_blank" rel="noopener">github.com/AzrielTheHellrazor/sorosign</a>
-          </div>
-          <span class="spec-list__val">MIT</span>
-        </li>
-      </ul>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <div class="footer__grid">
-      <div>
-        <a class="brand" href="#main">
-          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
-            <path d="M6 23a11 11 0 0 1 18-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/>
-            <circle cx="24" cy="14" r="2.6" fill="#5AB9FC"/>
-          </svg>
-          <span>Sorosign</span>
-        </a>
-        <p class="footer__lede">Responsible vulnerability disclosure and timelocked bug bounty escrow for Stellar and Soroban protocols.</p>
-      </div>
-      <div>
-        <h3 class="footer__heading">Sections</h3>
-        <ul class="footer__list">
-          <li><a href="#protocol">Protocol</a></li>
-          <li><a href="#workflow">How it works</a></li>
-          <li><a href="#testnet">Testnet proof</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="footer__heading">Links</h3>
-        <ul class="footer__list">
-          <li><a href="https://github.com/AzrielTheHellrazor/sorosign" target="_blank" rel="noopener">GitHub repository</a></li>
-          <li><a href="https://lab.stellar.org/r/testnet/contract/CDDAITXLUUUK43YI5AZY2PFU3EQUWJRXROFFUE6VQNXMNL2QHUCFUFJX" target="_blank" rel="noopener">Stellar Lab contract</a></li>
-          <li><a href="https://stellar.expert/explorer/testnet/tx/dec97284757fb8509de797f0fa3f322d7c2225d74ffc42a626a30b738eefb10b" target="_blank" rel="noopener">Deploy transaction</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <span>2026 Sorosign</span>
-      <span>MIT License</span>
+  <div class="wrap footer__row">
+    <span>Sorosign</span>
+    <div class="footer__links">
+      <a href="contract.html">Contract</a>
+      <a href="https://github.com/AzrielTheHellrazor/sorosign" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://stellar.expert/explorer/testnet/tx/dec97284757fb8509de797f0fa3f322d7c2225d74ffc42a626a30b738eefb10b" target="_blank" rel="noopener">Stellar Expert</a>
     </div>
   </div>
 </footer>
 
 <script type="module">
   import fx from './assets/effects/fx.js';
-  const palette = {
+  fx.mountAll(document, {
     bg: '#090A0C',
     surface: '#111318',
     ink: '#ECECEE',
-    muted: '#8A93A2',
+    muted: '#868F9E',
     accent: '#5AB9FC'
-  };
-  fx.mountAll(document, palette);
+  });
 </script>
 </body>
 </html>
