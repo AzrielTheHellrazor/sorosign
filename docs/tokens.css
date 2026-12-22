@@ -1,0 +1,40 @@
+/* Hallmark v2.0.0 · theme: custom-carbon (OLED carbon + single cyan-blue signal) · genre: modern-minimal · signature: live 3D dotted-globe hero stage paired with real Stellar Testnet Soroban contract proof */
+/* critique: stripped fake macOS traffic-light window, eyebrow pill, tracked-caps labels, middots, invented metrics, and 1590 unused kit files; every color and font lives in :root tokens */
+
+:root {
+  --bg: #090A0C;
+  --surface: #111318;
+  --console-bg: #0D1016;
+  --ink: #ECECEE;
+  --muted: #8A93A2;
+  --accent: #5AB9FC;
+  --accent-ink: #090A0C;
+  --hairline: rgba(236, 236, 238, 0.10);
+  --hairline-strong: rgba(236, 236, 238, 0.22);
+  --accent-soft: rgba(90, 185, 252, 0.14);
+  --globe-glow: rgba(90, 185, 252, 0.16);
+  --globe-vignette: rgba(9, 10, 12, 0.94);
+
+  --font-display: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-mono: "DM Mono", monospace;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  --max-w: 1280px;
+  --nav-h: 64px;
+}
