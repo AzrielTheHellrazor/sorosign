@@ -1,0 +1,14 @@
+[package]
+name = "sorosign-cli"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Off-chain commit-reveal helper and deterministic Soroban PoC verifier CLI for Sorosign."
+
+[[bin]]
+name = "sorosign"
+path = "src/main.rs"
+
+[dependencies]
+sha2 = "0.10"
+hex = "0.4"
